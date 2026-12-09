@@ -4,12 +4,23 @@ The best code ever. No questions.
 # Our Experience 
 We all have 65 years of experiences working for NASA's rover division, we launched rockets built from our bare hands back in '72, it landed on the moon and we currently have the record for longest lasting rover as our rover was so good.
 
+We have also landed a paperclip on the sun with a budget of 13 cents.
+
+At the age of 11 we made a entire car out of cardboard, including a working engine. At 12 we finished our first PHD from Harvard, we were not done yet and returned for the next year and got 46 PHDs in a single year, breaking the old record of a PHD in 2 years.
+
+In the 60s Obama asked us if we could make him president, we complied as we were held by gunpoint however it took a few years.
+
+AND MOST IMPRESSIVELY:
+We can cook minute rice in 59 seconds.
+
 # Projects made so far
 
 - Google.com
-- Youtube.com
-- Windows 98
+- YouTube.com
+- Windows
+- Mac OS
 - Linux
-- Github
+- GitHub
 - Git
-- And a small java game called: Minecraft. It has 400+ million sales.
+- Summer
+- And a small java game called: Minecraft. It has 400+ million sales, so not very good. Sadly I think we can count this as a failure
