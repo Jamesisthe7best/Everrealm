@@ -28,3 +28,7 @@ We can cook minute rice in 59 seconds.
 # Proof
 <img width="853" height="480" alt="New Project" src="https://github.com/user-attachments/assets/b5aae3fa-2ada-44b9-afc7-ea1b215bef2b" />
 
+<img width="1184" height="1044" alt="Our_Trip_Photos" src="https://github.com/user-attachments/assets/857a30f0-127a-4163-862b-6c9a55483660" />
+
+<img width="323" height="480" alt="useless-google-facts-first-server-lego-1268337462" src="https://github.com/user-attachments/assets/4fa23e79-260d-4168-a7c2-2203e9f33e84" />
+
