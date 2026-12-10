@@ -24,3 +24,6 @@ We can cook minute rice in 59 seconds.
 - Git
 - Summer
 - And a small java game called: Minecraft. It has 400+ million sales, so not very good. Sadly I think we can count this as a failure
+
+# Proof
+![phd](Images/New Project.gif)
